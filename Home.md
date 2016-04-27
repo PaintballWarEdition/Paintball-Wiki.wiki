@@ -15,7 +15,7 @@ The whole directory structure looks like this:
     +--Paintball/ # Base directory for Paintball
         |-- addons/ # Addons can create sub-folders for their data inside here
         |-- arenas/ # Contains the arenas
-        |-- gamemodes/ # Contains sub-folders for the different gamemodes and their settings
+        |-- gamemodes/ # Contains sub-folders for the different gamemodes
         |-- languages/ # Contains language files
              |-- addons/ # Addons can place their language files here
              |-- core/ # Contains the language files for Paintball itself
@@ -26,8 +26,8 @@ The whole directory structure looks like this:
         |-- config.yml # Contains core Paintball settings
         |-- data.db # SQLite database file which stores player info and statistics
         |-- levels.yml # Contains the levels
-        |-- loadouts.yml # Contains the loadouts, ready to be included in shop items
-        |-- shop-items.yml # Contains the shop items, ready to be included in the shops
+        |-- loadouts.yml # Contains the loadouts
+        |-- shop-items.yml # Contains the shop items, ready to be included in shops
         |-- shops.yml # Contains the shops
         |-- version.dat # Contains versioning information (don't modify this!)
 ```
