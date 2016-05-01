@@ -1,18 +1,58 @@
 ![Header-Image](http://dev.bukkit.org/thumbman/images/89/435/600x216/pb_header.png.-m1.png)
-## Installation 
 
-# Prerequisites
+## Prerequisites
 
-+ You must have the latest version of spigot running on your server (1.9)
+#### Spigot
 
-# Installation
+You must have Spigot (https://www.spigotmc.org/) installed on your server.  
+Usually every Paintball release will state which versions of Spigot/Bukkit it is compatible with.
 
-1 Stop your server
+#### Required Dependencies
 
-2 Drop your Paintball-\<version\>.jar into your plugins folder.
- 
-3 Drop your Armory-\<version\>.jar into your plugins folder.
+There are no strictly required dependencies currently.
 
-4 Drop your BlaCommon-\<version\>.jar into your plugins folder.
+#### Optional Dependencies
 
-5 Start your server
+A few additionally features require the following plugins to be running on your server:  
+* [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) for [[Vault Rewards]]
+* [Votifier](http://dev.bukkit.org/bukkit-plugins/votifier/) or [NuVotifier](https://www.spigotmc.org/resources/nuvotifier.13449/) for [[Votifier Rewards]]
+* [Individual Signs](http://dev.bukkit.org/bukkit-plugins/individual-signs/) for individual [[Statistic Signs]]
+
+## Installation
+
+1. Stop your server.
+2. Download the latest version of Paintball from [here](http://dev.bukkit.org/bukkit-plugins/paintball_pure_war/files/).
+3. Always read the changelogs: These can contain important notices about known issues, or special updating instructions.
+4. Drop the Paintball-\<version\>.jar into your plugins folder.
+5. Start your server.
+6. Check the complete console output / server log: If all went well there should be no errors, stack traces, or warnings.
+
+## Directory structure
+
+Paintball will create its base directory inside the server's plugins folder at:  
+`<serverRoot>/plugins/Paintball/`
+
+The whole directory structure looks like this:
+
+```ruby
+../plugins/ # The server's plugins folder
+    +--Paintball/ # Base directory for Paintball
+        |-- addons/ # Addons can create sub-folders for their data inside here
+        |-- arenas/ # Contains the arenas
+        |-- gamemodes/ # Contains sub-folders for the different gamemodes
+        |-- languages/ # Contains language files
+             |-- addons/ # Addons can place their language files here
+             |-- core/ # Contains the language files for Paintball itself
+                 |-- default_enUS.txt
+                 +-- ..
+        |-- lobbies/ # Contains the lobbies
+        |
+        |-- config.yml # Stores the core Paintball settings
+        |-- data.db # SQLite database file which stores player info and statistics
+        |-- levels.yml # Stores the levels
+        |-- loadouts.yml # Stores the loadouts
+        |-- playlists.yml # Stores the playlists
+        |-- shop-items.yml # Stores the shop items (for use in shops)
+        |-- shops.yml # Stores the shops
+        |-- version.dat # Contains versioning information (don't modify this!)
+```
