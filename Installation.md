@@ -11,7 +11,7 @@
 
 2 Drop your Paintball-\<version\>.jar into your plugins folder.
  
-3 Drop your Armrory-\<version\>.jar into your plugins folder.
+3 Drop your Armory-\<version\>.jar into your plugins folder.
 
 4 Drop your BlaCommon-\<version\>.jar into your plugins folder.
 
