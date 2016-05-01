@@ -1,8 +1,43 @@
-####[[Home]]
+#### [[Home]]
 
-####[[Main Configuration]]
+#### Getting Started
+* [[About]]
+* [[Installation]]
+* [[Permissions]]
+* [[Basic Setup]]
+* [[Arena Setup]]
+* [[Lobby Setup]]
+* [[Playlist Setup]]
+* [[FAQ]]
 
-####[[Setup]]
+#### [[Configuration]]
+* [[Main Config]]
+* [[Levels]]
+* [[Loadouts]]
+* [[Shops]]
+* [[Armory (Weapons)]]
 
-* [[Lobby]]
-* [[Arena]]
+#### [[Commands]]
+* [[Player Commands]]
+* [[Admin Commands]]
+* [[Arena Commands]]
+* [[Lobby Commands]]
+* [[Playlist Commands]]
+
+#### More Features
+* [[Command Signs]]
+* [[Statistic Signs]]
+
+#### [[Messages]]
+* [[Translating]]
+* [[Available Translations]]
+
+#### Need Help?
+* [[Common Issues]]
+* [[Submitting Bug Reports]]
+* [[Submitting Feature Requests]]
+
+#### Developers
+* [[API Documentation]]
+* [[Creating Gamemodes]]
+* [[Creating Weapons]]
