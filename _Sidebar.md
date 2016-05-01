@@ -27,6 +27,9 @@
 #### More Features
 * [[Command Signs]]
 * [[Statistic Signs]]
+* [[Melodies]]
+* [[Vault Rewards]]
+* [[Votifier Rewards]]
 
 #### [[Messages]]
 * [[Translating]]
