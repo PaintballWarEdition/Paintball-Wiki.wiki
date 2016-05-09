@@ -1,6 +1,6 @@
 # Welcome to the wiki of Paintball!
 
-[[include:_Header]]
+[[include:Header]]
 
 ### About
 
