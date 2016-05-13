@@ -15,7 +15,7 @@ Paintball bundles all its required dependencies within one **Paintball-\<version
 
 #### Optional Dependencies
 
-A few additionally features require the following plugins to be running on your server:  
+A few additional features require the following plugins to be running on your server:  
 * [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) for [[Vault Rewards]]
 * [Votifier](http://dev.bukkit.org/bukkit-plugins/votifier/) or [NuVotifier](https://www.spigotmc.org/resources/nuvotifier.13449/) for [[Votifier Rewards]]
 * [Individual Signs](http://dev.bukkit.org/bukkit-plugins/individual-signs/) for individual [[Statistic Signs]]
