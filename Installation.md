@@ -10,8 +10,8 @@ Usually every Paintball release will state which versions of Spigot/Bukkit it is
 #### Required Dependencies
 
 Paintball releases have all their required dependencies bundled within one 'Paintball-\<version\>.zip' file:
-* Armory: This plugins provides the Weapons and other related gadgets. You can find more information about it in the separate [Armory-Wiki](https://github.com/PaintballWarEdition/Armory-Wiki/wiki).
-* BlaCommon: This plugins provides common utilities and code shared between Armory and Paintball (and potentially other projects).
+* **Armory**: This plugins provides the Weapons and other related gadgets. You can find more information about it in the separate [Armory-Wiki](https://github.com/PaintballWarEdition/Armory-Wiki/wiki).
+* **BlaCommon**: This plugins provides common utilities and code shared between Armory and Paintball (and potentially other projects).
 
 #### Optional Dependencies
 
