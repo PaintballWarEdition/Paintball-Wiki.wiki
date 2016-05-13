@@ -9,9 +9,9 @@ Usually every Paintball release will state which versions of Spigot/Bukkit it is
 
 #### Required Dependencies
 
-Paintball releases have all their required dependencies bundled within one '**Paintball-\<version\>.zip**' file:
-* **Armory**: This plugins provides the Weapons and other related gadgets. You can find more information about it in the separate [Armory-Wiki](https://github.com/PaintballWarEdition/Armory-Wiki/wiki).
-* **BlaCommon**: This plugins provides common utilities and code shared between Armory and Paintball (and potentially other projects).
+Paintball bundles all its required dependencies within one **Paintball-\<version\>.zip** file:
+* **Armory**: This plugin provides the weapons and other related gadgets. You can find more information about it in the separate [Armory-Wiki](https://github.com/PaintballWarEdition/Armory-Wiki/wiki).
+* **BlaCommon**: This plugin provides common utilities and code shared between Armory and Paintball (and potentially other projects).
 
 #### Optional Dependencies
 
@@ -25,7 +25,7 @@ A few additionally features require the following plugins to be running on your 
 1. Stop your server.
 2. Download the latest version of Paintball from [here](http://dev.bukkit.org/bukkit-plugins/paintball_pure_war/files/).
 3. Always read the changelogs: These can contain important notices about known issues, or special updating instructions.
-4. Extract the **Paintball-\<version\>.zip** file and move all contained files into your servers plugins folder: **Paintball-\<version\>.jar**, **Armory-\<version\>.jar** and **BlaCommon-\<version\>.jar**
+4. Extract the **Paintball-\<version\>.zip** file and move all contained files into your server's plugins folder: **Paintball-\<version\>.jar**, **Armory-\<version\>.jar** and **BlaCommon-\<version\>.jar**
 5. Start your server.
 6. Check the complete console output / server log: If all went well there should be no errors, stack traces, or warnings.
 
