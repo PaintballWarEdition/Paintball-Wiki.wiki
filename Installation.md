@@ -58,3 +58,13 @@ The whole directory structure looks like this:
         |-- shops.yml # Stores the shops
         |-- version.dat # Contains versioning information (don't modify this!)
 ```
+
+## What's next?
+
+Paintball should work right out of the box after successful installation.
+
+* In case you are running some sort of permissions plugin on your server, take a look at the [[Permissions]] page to assign your admins and players the correct Paintball-related permission nodes.
+
+* While the default configuration of Paintball should work just fine for most servers, you might want to look through the available options and adjust whatever you need. Take a look at the [[Configuration]] page.
+
+* To get everything setup in-game and your first Paintball matches running, take a look at the [[Basic Setup]] page.
